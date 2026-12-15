@@ -30,6 +30,8 @@
           title: RAG with Hugging Face and Milvus
         - local: rag_evaluation
           title: RAG Evaluation
+        - local: evaluation_missing_scores
+          title: Evaluate a release when some scores are missing
         - local: llm_judge
           title: Using LLM-as-a-judge for an automated and versatile evaluation
         - local: llm_judge_evaluating_ai_search_engines_with_judges_library
