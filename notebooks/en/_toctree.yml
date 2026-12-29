@@ -10,6 +10,8 @@
       sections:
         - local: mlflow_ray_serve
           title: Signature-Aware Model Serving from MLflow with Ray Serve
+        - local: quantized_sciml_precision_audit
+          title: Auditing Quantized Scientific ML Models for Physical and Ranking Drift
 
     - title: LLM Recipes
       isExpanded: false
