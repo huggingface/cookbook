@@ -8,6 +8,8 @@
     - title: MLOps Recipes
       isExpanded: false
       sections:
+        - local: compare_ctc_by_speaker
+          title: Compare CTC transcripts by speaker without rerunning inference
         - local: mlflow_ray_serve
           title: Signature-Aware Model Serving from MLflow with Ray Serve
 
